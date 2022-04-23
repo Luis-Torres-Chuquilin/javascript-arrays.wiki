@@ -1,0 +1,1 @@
+This Wiki is created with the purpose of giving an overview of arrays and their use in different cases. 
